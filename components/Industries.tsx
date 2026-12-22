@@ -1,7 +1,7 @@
 import { IconEcommerce, IconExchanges, IconMarketplaces, IconNeobank } from "./icons";
 
 const INDUSTRIES = [
-  { icon: IconExchanges, name: "Exchanges", desc: "ZAR on/off-ramps for crypto and digital asset platforms." },
+  { icon: IconExchanges, name: "Exchanges", desc: "ZAR on-ramps for crypto and digital asset platforms." },
   { icon: IconMarketplaces, name: "Marketplaces", desc: "Collect from buyers and sellers across South Africa, one ledger." },
   { icon: IconEcommerce, name: "E-commerce", desc: "Accept cash, card, and bank app — reach customers card-only checkouts miss." },
   { icon: IconNeobank, name: "Neobanks", desc: "Launch in South Africa on rails and compliance you don't have to build." },

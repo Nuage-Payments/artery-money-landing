@@ -6,14 +6,14 @@ const CARDS = [
     kicker: "Collection",
     title: "Artery Rails",
     desc: "Three rails, one integration. Cash at 90,000+ retail points, card, or straight from a banking app — the payment methods South Africans already use, reaching banked and unbanked customers alike.",
-    items: ["Cash · 90,000+ retail points", "Card · Visa & Mastercard", "Bank app · instant transfer"],
+    items: ["Cash · 90,000+ retail points", "Card · Visa & Mastercard at the till", "Bank app · pay a bill"],
   },
   {
     icon: IconLiquidity,
     kicker: "Settlement",
     title: "Artery Liquidity",
-    desc: "FX happens live, and your ledger updates instantly — every transaction converted and recorded the moment it lands. Withdraw to your corporate bank account or wallet within T+2.",
-    items: ["Live FX, instant ledger update", "Withdraw to bank account or wallet", "T+2 withdrawal", "Payouts — coming soon"],
+    desc: "FX happens live, and your ledger updates instantly — every transaction converted and recorded the moment it lands. Settled to your balance in T+3, then withdraw in USDT whenever you choose.",
+    items: ["Live FX, instant ledger update", "Withdraw to your USDT wallet", "T+3 settlement", "Payouts — coming soon"],
   },
   {
     icon: IconLedger,
@@ -26,8 +26,8 @@ const CARDS = [
     icon: IconTrust,
     kicker: "Compliance",
     title: "Artery Trust",
-    desc: "Regulated from day one. Artery is PASA-registered under ABSA sponsorship, with KYC/KYB, sanctions screening, and AML monitoring on every transaction — so you inherit a compliant system, not a liability.",
-    items: ["PASA-registered · ABSA sponsor", "KYC / KYB on every partner", "AML & sanctions screening", "FSCA & FIC Act reporting"],
+    desc: "Built for regulation from day one. Artery's PASA registration is in progress, with KYC/KYB, sanctions screening, and AML monitoring on every transaction — so you inherit a compliant system, not a liability.",
+    items: ["PASA registration in progress", "KYC / KYB on every partner", "AML & sanctions screening"],
   },
 ];
 

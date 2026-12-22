@@ -253,7 +253,7 @@ export default function SettlementFlow({ cycleSeconds = 5.6 }: { cycleSeconds?: 
         `<div class="flow-lid">${id}</div>` +
         `<div class="flow-lamt">${fmtUSD(c.usd)}</div>` +
         `<div class="flow-lconv">${fmtZAR(t.zar)} · @${t.rate.toFixed(2)}</div>` +
-        `<div class="flow-lstat">${LEDGER_CHECK}T+2</div>`;
+        `<div class="flow-lstat">${LEDGER_CHECK}T+3</div>`;
       ledger!.prepend(row);
       while (ledger!.children.length > 5) ledger!.removeChild(ledger!.lastChild!);
       refreshTotal();
@@ -281,7 +281,7 @@ export default function SettlementFlow({ cycleSeconds = 5.6 }: { cycleSeconds?: 
       const c = settle(cur!);
       if (tsec >= PHASE.hold[0]) setStep(0, fmtZAR(cur!.zar));
       if (tsec >= PHASE.hold[0] + 0.28) {
-        setStep(1, "−" + fmtZAR(c.fee) + " (" + (cur!.feePct * 100).toFixed(1) + "%)");
+        setStep(1, "−" + fmtZAR(c.fee));
         doneStep(0);
       }
       if (tsec >= PHASE.hold[0] + 0.56) {
@@ -476,9 +476,9 @@ export default function SettlementFlow({ cycleSeconds = 5.6 }: { cycleSeconds?: 
 
           <div className="flow-settle" style={{ left: "88%", top: "50%" }}>
             <div className="flow-scard" ref={scardRef}>
-              <div className="flow-sk">Settlement · USDC</div>
+              <div className="flow-sk">Settlement · USDT</div>
               <div className="flow-sbal" ref={sbalRef}>$0.00</div>
-              <div className="flow-ssub">Available T+2</div>
+              <div className="flow-ssub">Available T+3</div>
             </div>
           </div>
         </div>

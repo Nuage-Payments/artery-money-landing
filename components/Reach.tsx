@@ -8,8 +8,8 @@ export default function Reach() {
         </div>
         <div className="reach-text">
           Global platforms can now reach customers who don&apos;t have a bank account or a card. Cash-in at any of{" "}
-          <strong>90,000+ retail points</strong> turns Artery into a bank account for users who&apos;ve never had
-          one — no card, no branch, no app required to get started.
+          <strong>90,000+ retail points</strong> lets people who&apos;ve never had a bank account pay you in cash — no card, no branch, no app
+          required.
         </div>
       </div>
     </section>

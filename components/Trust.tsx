@@ -1,8 +1,7 @@
 import { IconCheck } from "./icons";
 
 const CHECKS = [
-  "PASA-registered, ABSA sponsored",
-  "FSCA & FIC Act compliant",
+  "PASA registration in progress",
   "ZAR and USD recorded on every transaction",
 ];
 
@@ -12,11 +11,11 @@ export default function Trust() {
       <div className="scale-grid">
         <div>
           <h2 className="scale-h2">
-            Built on <span className="red">South African</span> rails. Trusted by regulators.
+            Built on <span className="red">South African</span> rails. Built for regulation.
           </h2>
           <p className="scale-sub">
-            Artery is licensed infrastructure, not a workaround. Every transaction runs through a PASA-registered
-            system under ABSA sponsorship — built for exchanges, marketplaces, and platforms that need South Africa
+            Artery is infrastructure, not a workaround. KYC/KYB, sanctions screening and AML monitoring run
+            on every transaction, and PASA registration is in progress — built for exchanges, marketplaces, and platforms that need South Africa
             done right.
           </p>
           <div className="checklist">
