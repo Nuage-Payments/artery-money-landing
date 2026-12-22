@@ -5,3 +5,4 @@ The Artery website. Next.js with a static export: `npm run build` writes the who
 - `npm install`, then `npm run dev` to work on it locally.
 - Links to the app, docs and contact form live in `components/links.ts`.
 - The legal pages are rendered from `content/legal/*.md`. These are copies: change the master document first, then copy it here and update the date in `components/legalPages.ts`.
+- Every pull request gets a Netlify preview. Merging to `main` puts the change live on artery.money.
