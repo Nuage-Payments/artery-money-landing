@@ -53,7 +53,7 @@ We'd like you to know the limits before you use Artery.
 
 **No deposit insurance.** South Africa's Corporation for Deposit Insurance (CODI) covers qualifying deposits at member banks, up to R100,000 for each depositor at each bank. Artery is not a bank, so your Artery balance isn't covered.
 
-**USDT can lose value.** USDT is designed to be worth one US dollar, but a third party issues it and nobody guarantees that value. If it falls, you carry the loss. We may pause all withdrawals if USDT falls below $0.90, or if its issuer freezes it or fails.
+**USDT can lose value.** USDT is designed to be worth one US dollar, but a third party issues it and nobody guarantees that value. If it falls, you carry the loss.
 
 **Mistaken transfers can be permanent.** If you send the wrong token, use the wrong network or enter the wrong address, we may not be able to credit or recover it. Read the [funding rules](https://docs.artery.money/knowledge-base/funding-with-stablecoin) first, and test each new wallet with a small amount.
 
