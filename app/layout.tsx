@@ -34,6 +34,11 @@ const spaceMono = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://artery.money"),
+  alternates: { canonical: "./" },
+  // Shared links use app/opengraph-image.png, and each page's own title.
+  openGraph: { type: "website", siteName: "Artery" },
+  twitter: { card: "summary_large_image" },
   title: "Artery — The infrastructure moving money in South Africa",
   description:
     "Three rails. One integration. Global platforms reach South Africa's banked and unbanked customers alike — cash, card, and bank app, settled to the currency you run on.",
