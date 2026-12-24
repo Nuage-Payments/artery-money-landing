@@ -82,3 +82,4 @@ We'll tell you about a hold that affects you as soon as we can, unless the law p
 ## Questions
 
 Email support@artery.money. Your partner agreement is the binding document for live services. If it says something different from this page, the agreement applies.
+
