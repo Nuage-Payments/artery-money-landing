@@ -6,7 +6,7 @@ import { marked } from "marked";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import HelpWidget from "@/components/HelpWidget";
-import { LEGAL_PAGES, LEGAL_UPDATED } from "@/components/legalPages";
+import { LEGAL_PAGES, LEGAL_UPDATED, LEGAL_UPDATED_BY_PAGE } from "@/components/legalPages";
 
 export const dynamicParams = false;
 
@@ -47,7 +47,7 @@ export default async function LegalPage({ params }: Props) {
       <Nav />
       <main className="legal">
         <h1 className="legal-title">{title}</h1>
-        <p className="legal-updated">Last updated: {LEGAL_UPDATED}</p>
+        <p className="legal-updated">Last updated: {LEGAL_UPDATED_BY_PAGE[slug] ?? LEGAL_UPDATED}</p>
         <article className="legal-body" dangerouslySetInnerHTML={{ __html: html }} />
       </main>
       <Footer />
