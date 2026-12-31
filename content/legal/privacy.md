@@ -25,7 +25,7 @@ POPIA also protects information about companies. Where it does, so does this pol
 
 | Who you are | What we collect | Where it comes from |
 |---|---|---|
-| **Website visitor** | IP address, browser and device type, and the pages requested | Your device |
+| **Website visitor** | IP address, browser and device type, country, the pages requested, the website you came from and the links you click | Your device |
 | **Someone who contacts us** | Name, company, email address and what you tell us | You |
 | **Account user** | Work email, company name, country of incorporation, role, sign-in records, IP address and actions on the account | You, your company and your device |
 | **Person checked for KYB** | Name, role, ownership share, date of birth, nationality, home address, identity document, live selfie, proof of address and screening results | You, your company, our identity provider and public sources |
@@ -70,7 +70,7 @@ A person makes the final decision on whether to approve a partner. If you think 
 
 We share information only where there's a reason to, with:
 
-- **Service providers** that work for us: hosting, sign-in, email, document storage, electronic signature, online forms, support and identity verification
+- **Service providers** that work for us: hosting, sign-in, email, document storage, electronic signature, online forms, website statistics, support and identity verification
 - **Payment and custody providers:** banks, payment networks, retailers, and the provider that holds USDT
 - **Partners,** about the payments made to them
 - **Authorities:** regulators, the Financial Intelligence Centre, courts and the police, where the law requires or allows it
@@ -114,6 +114,8 @@ After that, we delete the information or remove anything that identifies you. We
 ## 12. Cookies
 
 Our website doesn't use advertising cookies.
+
+We count visits and clicks on our website to see how it's used. The tool we use for this doesn't set cookies or show us your name.
 
 Our sandbox and dashboard use cookies and similar browser storage to keep you signed in, remember your browser if you ask us to, and protect your account. If you block them, sign-in may not work.
 
